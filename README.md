@@ -1,4 +1,4 @@
-<h1 align="center">ObliqueFit</h1>
+h1 align="center">ObliqueFit</h1>
 
 <p align="center">
   A MATLAB App for generating synthetic oblique perspective images from LAS/LAZ point clouds, with GeoTIFF and XYZ export.
@@ -7,6 +7,7 @@
 <p align="center">
   <img alt="MATLAB" src="https://img.shields.io/badge/MATLAB-R2020b%2B-blue">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-green">
+  <a href="https://doi.org/10.5281/zenodo.20458859"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.20458859.svg"></a>
 </p>
 
 ---
@@ -147,6 +148,20 @@
 ## Citation
 
 If you use ObliqueFit in your research, publications, or presentations, please cite it. A `CITATION.cff` file is included in this repository, and GitHub displays a **Cite this repository** button in the right-hand panel. Citation helps support further development and makes your research reproducible.
+
+The archived release (v1.0.1) is available on Zenodo: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20458859.svg)](https://doi.org/10.5281/zenodo.20458859)
+
+```bibtex
+@software{esmaeili_obliquefit_2026,
+  author    = {Esmaeili, Maryam and Gigli, Giovanni and Micklethwaite, Steven},
+  title     = {ObliqueFit: ObliqueFit App, Version 1.0.1},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {v1.0.1},
+  doi       = {10.5281/zenodo.20458859},
+  url       = {https://doi.org/10.5281/zenodo.20458859}
+}
+```
 
 ---
 
