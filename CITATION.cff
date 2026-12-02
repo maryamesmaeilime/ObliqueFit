@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "ObliqueFit: ObliqueFit App"
+abstract: >-
+  ObliqueFit is a MATLAB app for rendering synthetic oblique perspective
+  images and spatial data products from LAS/LAZ point cloud datasets. Users
+  can define virtual camera positions, generate georeferenced rasters, and
+  export RGB, RGBXYZ, depth images and XYZ tables for geoscience applications.
+version: "1.0.1"
+date-released: "2026-05-30"
+doi: "10.5281/zenodo.20458859"
+license: MIT
+repository-code: "https://github.com/maryamesmaeilime/ObliqueFit"
+keywords:
+  - point cloud
+  - LiDAR
+  - LAS
+  - LAZ
+  - synthetic oblique imagery
+  - GeoTIFF
+  - MATLAB
+authors:
+  - family-names: Esmaeili
+    given-names: Maryam
+    orcid: "https://orcid.org/0000-0002-0999-7076"
+    affiliation: "University of Florence"
+    email: "maryam.esmaeili@unifi.it"
+  - family-names: Gigli
+    given-names: Giovanni
+    orcid: "https://orcid.org/0000-0003-4317-5882"
+    affiliation: "University of Florence"
+    email: "giovanni.gigli@unifi.it"
+  - family-names: Micklethwaite
+    given-names: Steven
+    orcid: "https://orcid.org/0000-0001-6944-9154"
+    affiliation: "University of Queensland"
+    email: "s.micklethwaite@uq.edu.au"
