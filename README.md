@@ -1,4 +1,4 @@
-h1 align="center">ObliqueFit</h1>
+
 
 <p align="center">
   A MATLAB App for generating synthetic oblique perspective images from LAS/LAZ point clouds, with GeoTIFF and XYZ export.
